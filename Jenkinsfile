@@ -7,8 +7,7 @@ pipeline {
             steps {
                     echo "Running Selenium Tests using pytest"
 
-                    // Install Python dependencies
-                    bat 'python -m pip install -r requirements.txt'
+                    // Install Python dependencie
 
                     // ✅ Start Flask app in background
                     bat 'start /B python app.py'
